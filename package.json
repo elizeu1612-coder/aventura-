@@ -15,8 +15,13 @@
   "build": {
     "appId": "com.elemental.dungeonsurvivors",
     "productName": "Elemental Dungeon Survivors",
-    "files": ["index.html", "main.js", "lib/**/*", "icon.png"],
-    "win": { "target": [{ "target": "nsis", "arch": ["x64"] }, { "target": "portable", "arch": ["x64"] }] },
-    "nsis": { "oneClick": false, "allowToChangeInstallationDirectory": true, "shortcutName": "Elemental Dungeon Survivors" }
+    "files": [
+      "**/*"
+    ],
+    "win": {
+      "target": [
+        { "target": "portable", "arch": ["x64"] }
+      ]
+    }
   }
 }
