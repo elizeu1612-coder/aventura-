@@ -19,11 +19,11 @@ jobs:
           node-version: '20'
 
       - name: Install dependencies
-        working-directory: elizeu
+        working-directory: aventura
         run: npm install
 
       - name: Build Windows executable
-        working-directory: elizeu
+        working-directory: aventura
         run: npm run dist:win
 
       - name: Upload Windows EXE artifact
