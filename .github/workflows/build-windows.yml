@@ -19,15 +19,13 @@ jobs:
           node-version: '20'
 
       - name: Install dependencies
-        working-directory: aventura
         run: npm install
 
       - name: Build Windows executable
-        working-directory: aventura
         run: npm run dist:win
 
       - name: Upload Windows EXE artifact
         uses: actions/upload-artifact@v4
         with:
-          name: elemental-dungeon-survivors-windows-exe
-          path: elizeu/dist/*.exe
+          name: elemental-dungeon-survivors-windows
+          path: dist/*.exe
